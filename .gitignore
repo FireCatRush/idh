@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+*.tmp
+*.zip
+
+# Study data and manuscript files should be shared only when explicitly approved.
+*.xlsx
+*.xls
+*.docx
+*.doc
+data/
+legacy/
+paper/
+raw/
+assert/
